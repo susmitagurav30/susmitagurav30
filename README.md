@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi there, I'm Susmita Gurav! 👋
 
-<!--
-**susmitagurav30/susmitagurav30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student in Artificial Intelligence & Data Science  
+💻 Aspiring Data Scientist | AI/ML Enthusiast
 
-Here are some ideas to get you started:
+I'm passionate about Data Science, Artificial Intelligence, and Machine Learning. I enjoy exploring data, developing intelligent applications, and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🔭 Currently working on AI/ML and Data Science projects.
+- 🌱 Learning Machine Learning, Deep Learning, and MLOps.
+- 👯 Interested in collaborating on AI, ML, and Data Science projects.
+- 💬 Ask me about Python, Machine Learning, Data Analysis, and Deep Learning.
+- 🎯 Goal: To become a skilled Data Scientist and build impactful AI solutions.
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+- Python | C | C++
+
+**Data Science & Machine Learning**
+- NumPy | Pandas | Scikit-learn
+- Machine Learning | Deep Learning | NLP
+- Data Analysis | Computer Vision
+
+**Web Development & Frameworks**
+- HTML | CSS | Bootstrap
+- Flask | Streamlit
+
+**Database & Tools**
+- MongoDB | SQLite
+- Git | GitHub | VS Code | Google Colab
+
+### 📌 Featured Projects
+- 🧠 **NeuroScan-AI** – Brain Tumor Detection using Deep Learning.
+- 📊 **Invoice Matching & Fraud Detection** – Intelligent invoice verification and anomaly detection.
+- 🤖 **TAMARA** – AI-powered Vision and Navigation Assistant.
+- 🎬 **Movie Review Analyzer** – Sentiment Analysis and Movie Recommendation.
+
+### 📊 GitHub Journey
+Always learning, building, experimenting, and improving my skills through hands-on projects.
+
+### 🤝 Connect With Me
+- 💼 LinkedIn: Add your LinkedIn profile URL
+- 📧 Email: Add your professional email address
+
+---
+
+⭐ *Turning Data into Insights and Ideas into Innovation!* 
