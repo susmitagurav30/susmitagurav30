@@ -40,8 +40,8 @@ I'm passionate about Data Science, Artificial Intelligence, and Machine Learning
 Always learning, building, experimenting, and improving my skills through hands-on projects.
 
 ### 🤝 Connect With Me
-- 💼 LinkedIn: Add your LinkedIn profile URL
-- 📧 Email: Add your professional email address
+- 💼 LinkedIn: https://www.linkedin.com/in/susmita-gurav-9b90b032a?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- 📧 Email: susmitagurav2005@gmail.com 
 
 ---
 
