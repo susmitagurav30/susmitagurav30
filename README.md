@@ -32,7 +32,9 @@ I'm passionate about Data Science, Artificial Intelligence, and Machine Learning
 
 ### 📌 Featured Projects
 - 🧠 **NeuroScan-AI** – Brain Tumor Detection using Deep Learning.
+  link: https://neuroscan-ai-system.streamlit.app/
 - 📊 **Invoice Matching & Fraud Detection** – Intelligent invoice verification and anomaly detection.
+  link: https://invoice-matching-fraud-detection.streamlit.app/
 - 🤖 **TAMARA** – AI-powered Vision and Navigation Assistant.(currently working on)
 - 🎬 **Movie Review Analyzer** – Sentiment Analysis and Movie Recommendation.
 
